@@ -1,0 +1,6 @@
+{
+  "name": "Lumina 3D Studio",
+  "description": "A high-tech, minimal 3D visualizer and portfolio for GLTF models. Features interactive 3D scene, model customization, and a project request form with file uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
